@@ -2,7 +2,7 @@
 #!desc=解决中国大陆或香港 IP 无法使用 TikTok 的问题
 
 [Proxy Group]
-# 过滤澳门的原因是澳门节点有很大几率会落地香港，如不想过滤请自行删除 "|🇲🇴|\bMO\b|MAC|澳门|澳門"
+# 过滤掉澳门的原因是澳门节点有一定几率会落地香港，如需保留请自行删除 "|🇲🇴|\bMO\b|MAC|澳门|澳門"
 🌐 非香港 = url-test,policy-regex-filter=(?i)^(?!.*(?:🇭🇰|\bHK\b|HKG|Hong|香港|深港|沪港|京港|🇨🇳|\bCN\b|CHN|China|🇲🇴|\bMO\b|MAC|澳门|澳門)).*
 🇺🇸 美国 = url-test,policy-regex-filter=(?i)^(?!.*(?:🇭🇰|\bHK\b|HKG|Hong|香港|深港|沪港|京港|🇨🇳|\bCN\b|CHN|China|🇲🇴|\bMO\b|MAC|澳门|澳門)).*(🇺🇸|\bUS\b|USA|America|United States|LAX|凤凰城|洛杉矶|西雅图|芝加哥|纽约|美)
 🇰🇷 韩国 = url-test,policy-regex-filter=(?i)^(?!.*(?:🇭🇰|\bHK\b|HKG|Hong|香港|深港|沪港|京港|🇨🇳|\bCN\b|CHN|China|🇲🇴|\bMO\b|MAC|澳门|澳門)).*(🇰🇷|\bKR\b|KOR|Korea|ICN|首尔|韩|韓|春川)
